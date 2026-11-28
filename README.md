@@ -47,8 +47,8 @@ A voice AI front desk for clinics. A patient calls from the browser and talks th
 
 | Project | What it is | Stack |
 |---|---|---|
+| [**InvoicePro**](https://github.com/NikhilBansal28/InvoicePro-By-NikhilBansal) | GST invoicing app in the browser with exact tax maths, GSTIN validation, and PDF export; 130 unit and 18 end-to-end tests | JavaScript, HTML, CSS, Playwright |
 | [**Real-Time Location Tracker**](https://github.com/NikhilBansal28/RealTime-Tracker-Using-NodeJs) | Live device locations on a shared map, streamed over WebSockets | Node.js, Express, Socket.IO, Leaflet |
-| [**InvoicePro**](https://github.com/NikhilBansal28/InvoicePro-By-NikhilBansal) | Browser-based invoice generator with live preview and one-click PDF export | JavaScript, HTML, CSS, Bootstrap |
 | [**Employee Performance Evaluation System**](https://github.com/NikhilBansal28/Employee-Management-System) | Desktop HR application with employee records and 360-degree feedback | Java, Swing, MySQL |
 | [**Hotel Management System**](https://github.com/NikhilBansal28/Hotel-Management-System) | Front-desk desktop app for guests, rooms, bookings, and billing | Python, Tkinter, MySQL |
 
