@@ -1,40 +1,58 @@
 # Hi, I'm Nikhil Bansal
 
-**Software Engineer working on the evaluation side of AI: data annotation, RLHF, agent trajectory review, and LLM benchmarking.**
+**Software Engineer building Generative AI and agentic systems: multi-agent workflows, LLM tooling, and the backend services behind them.**
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-nikhilbansal28.github.io-5eead4?style=flat-square)](https://nikhilbansal28.github.io/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-nikhilbansal28-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nikhilbansal28/)
 [![Email](https://img.shields.io/badge/Email-er.nikhilbansal21%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:er.nikhilbansal21@gmail.com)
 
-I evaluate and improve production AI systems. I annotate and rank model output against structured rubrics, review autonomous agent trajectories step by step, and author benchmark tasks that frontier models genuinely fail. Open to remote work with AI labs and data partners across US and EU time zones.
+I design and ship LLM-powered software end to end: agent graphs that plan and use tools, guardrails that keep their output grounded in evidence, evaluation suites that measure whether they actually work, and the APIs and data stores that run them in production.
 
-## What I do
+## What I build
 
-- **Benchmark task authoring** — 400+ multi-step command-line tasks authored for Terminal-Bench 3.0, each accepted only after judge review and a genuine frontier model failure
-- **LLM and agent evaluation** — reasoning validity, code correctness, tool use, planning, and end-to-end task completion
-- **RLHF and SFT data quality** — preference ranking, rubric design, calibration, and gold-standard responses
-- **Agentic AI engineering** — multi-agent systems with LangGraph and MCP, built with evaluations and guardrails
+- **Agentic AI systems** — multi-agent workflows with LangGraph, where agents plan, call tools, and check each other's work
+- **LLM tooling** — tool servers over the Model Context Protocol (MCP), human-approval steps, and resumable runs
+- **Guardrails and evaluations** — evidence checks that reject unsupported output, and benchmarks that score agents against a non-LLM baseline
+- **Backend services** — REST APIs with FastAPI, PostgreSQL and Redis, packaged with Docker
+- **Model flexibility** — the same agent running on Gemini, Groq, or a local model through Ollama
 
-## Featured projects
+## Featured project
+
+### [Sherlog: Agentic Incident Investigator](https://github.com/NikhilBansal28/Sherlog-Agentic-Incident-Investigator)
+
+An AI incident investigator for containerised applications. Describe the problem in plain words, and a team of agents investigates the real, running Docker containers, names the one where the problem starts, shows the evidence, and proposes a fix.
+
+- A lead agent proposes competing hypotheses, investigators test them in parallel, and a reviewer tries to disprove the report
+- Read-only tools over MCP: logs, container state, resource usage, and Prometheus metrics
+- Evidence guardrails reject any report that blames a container nobody inspected
+- Nothing is changed without human approval
+- **Measured:** 7/7 injected faults traced to the right container, 11/11 adversarial cases passed, and 92% root-cause accuracy against 42% for a non-LLM baseline
+
+`Python` `LangGraph` `LangChain` `MCP` `FastAPI` `Docker` `Prometheus`
+
+## More projects
 
 | Project | What it is | Stack |
 |---|---|---|
-| [**Sherlog**](https://github.com/NikhilBansal28/Sherlog-Agentic-Incident-Investigator) | A multi-agent incident investigator for containerised applications. Traced 7/7 injected faults to the right container and passed 11/11 adversarial cases. | Python, LangGraph, MCP, FastAPI, Docker |
-| [**Real-Time Location Tracker**](https://github.com/NikhilBansal28/RealTime-Tracker-Using-NodeJs) | Live device locations on a shared map, streamed over WebSockets. | Node.js, Express, Socket.IO, Leaflet |
-| [**InvoicePro**](https://github.com/NikhilBansal28/InvoicePro-By-NikhilBansal) | Browser-based invoice generator with live preview and one-click PDF export. | JavaScript, HTML, CSS, Bootstrap |
-| [**Employee Performance Evaluation System**](https://github.com/NikhilBansal28/Employee-Management-System) | Desktop HR application with employee records and 360-degree feedback. | Java, Swing, MySQL |
-| [**Hotel Management System**](https://github.com/NikhilBansal28/Hotel-Management-System) | Front-desk desktop app for guests, rooms, bookings, and billing. | Python, Tkinter, MySQL |
+| [**Real-Time Location Tracker**](https://github.com/NikhilBansal28/RealTime-Tracker-Using-NodeJs) | Live device locations on a shared map, streamed over WebSockets | Node.js, Express, Socket.IO, Leaflet |
+| [**InvoicePro**](https://github.com/NikhilBansal28/InvoicePro-By-NikhilBansal) | Browser-based invoice generator with live preview and one-click PDF export | JavaScript, HTML, CSS, Bootstrap |
+| [**Employee Performance Evaluation System**](https://github.com/NikhilBansal28/Employee-Management-System) | Desktop HR application with employee records and 360-degree feedback | Java, Swing, MySQL |
+| [**Hotel Management System**](https://github.com/NikhilBansal28/Hotel-Management-System) | Front-desk desktop app for guests, rooms, bookings, and billing | Python, Tkinter, MySQL |
 
-## Skills
+## Tech stack
 
-**AI evaluation:** LLM Evaluation · RLHF · SFT · Benchmark Task Authoring · Agentic AI Evaluation · Trajectory Analysis · Preference Ranking · Rubric Design · Adversarial Testing · Prompt Engineering
+**Generative AI:** LangGraph · LangChain · Model Context Protocol (MCP) · Multi-Agent Systems · Tool Calling · Prompt Engineering · LLM Evaluation · Guardrails
 
-**Data annotation:** Data Labeling · Annotation Guidelines · QA Review · Gold-Standard Responses · Dataset Curation · Calibration
+**Models:** Gemini · Groq · Ollama (local models)
 
-**Languages and frameworks:** Python · Java · JavaScript · SQL · LangGraph · LangChain · MCP · FastAPI · Node.js
+**Languages:** Python · Java · JavaScript · SQL
 
-**Data and tools:** PostgreSQL · MySQL · Redis · Docker · Git · Azure DevOps · Postman
+**Backend:** FastAPI · REST APIs · Node.js · Express · WebSockets
+
+**Data and tools:** PostgreSQL · MySQL · Redis · Docker · Git · GitHub Actions · Azure DevOps · Postman
+
+**Certifications:** Microsoft Certified: Azure AI Engineer Associate · Microsoft Certified: Azure AI Fundamentals
 
 ## Get in touch
 
-The full picture of my evaluation work is on my [portfolio](https://nikhilbansal28.github.io/). The fastest way to reach me is [email](mailto:er.nikhilbansal21@gmail.com).
+I'm open to remote Generative AI and software engineering work. The fastest way to reach me is [email](mailto:er.nikhilbansal21@gmail.com), or connect on [LinkedIn](https://www.linkedin.com/in/nikhilbansal28/).
