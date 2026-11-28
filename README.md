@@ -2,7 +2,7 @@
 
 **Software Engineer building Generative AI and agentic systems: multi-agent workflows, voice AI agents, LLM tooling, and the backend services behind them.**
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-nikhilbansal28.github.io-5eead4?style=flat-square)](https://nikhilbansal28.github.io/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-nikhilbansal28.github.io%2Fai-4338ca?style=flat-square)](https://nikhilbansal28.github.io/ai/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-nikhilbansal28-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nikhilbansal28/)
 [![Email](https://img.shields.io/badge/Email-er.nikhilbansal21%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:er.nikhilbansal21@gmail.com)
 
